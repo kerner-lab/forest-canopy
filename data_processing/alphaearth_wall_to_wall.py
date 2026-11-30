@@ -90,6 +90,9 @@ AOI_YEAR = {
     'CA20_Brande_4326': 2018,
     '2017_USFS_Lidar_Umpqua_National_Forest_Tiller_OR_4326': 2017,
     '2017_USFS_Lidar_Diamond_Lake_OR_4326': 2017,
+    '2020_Lidar_Santa_Clara_County_CA_4326': 2020,
+    'WA_PierceCounty_1_2020_4326': 2020,
+    'WA_NorthCentral_3_2021': 2021,
 }
 
 
